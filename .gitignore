@@ -1,0 +1,8 @@
+.DS_Store
+data/
+at_home_data/
+behavioural_data/
+figures/
+__pycache__/
+*.pyc
+*.swp
